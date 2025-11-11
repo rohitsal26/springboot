@@ -1,4 +1,4 @@
-package com.java.user_credit_service;
+package com.java.user;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

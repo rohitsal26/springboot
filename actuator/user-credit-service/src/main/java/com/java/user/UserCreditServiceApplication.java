@@ -1,4 +1,4 @@
-package com.java.user_credit_service;
+package com.java.user;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
